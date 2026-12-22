@@ -8,23 +8,17 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
+  - title: "作品"
     url: /portfolio/
         
-  - title: "Blog Posts"
+  - title: "文章"
+    url: /year-archive/
+      
+  - title: "文章"
     url: /year-archive/
     
-  - title: "CV"
-    url: /cv/
+  - title: "关于"
+    url: /
     
   # - title: "CV"
   #   url: /cv-json/
