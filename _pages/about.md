@@ -8,9 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a third year undergraduate student from School of EECS, Peking University. My research interest includes computer vision, computer graphics, machine learning, and computational photography.
-I am very fortunate to be advised by Prof. of Lab from School of Computer Science, Peking University. I was advised by Prof. from School of Computer Science, Peking University.
-You can find my CV here: Qi qu's Curriculum Vitae.
+你好，我是黄志杰，北京联合大学机械工程专业本科生，主攻机械自动化与工控方向，熟悉西门子PLC、机械设计、电气接线，有竞赛和志愿经历，目标从事设备调试、自动化FAE相关工作。
 
 A data-driven personal website
 ======
