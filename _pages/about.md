@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: "关于我"
-excerpt: "关于我"
+title: "Find a job"
+excerpt: "who am i"
 author_profile: true
 redirect_from: 
   - /about/
