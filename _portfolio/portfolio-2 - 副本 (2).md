@@ -1,5 +1,5 @@
 ---
-title: "作品3"
+title: "作品2"
 excerpt: "freedom is not free<br/><img src='/images/微信图片_20261119211504_263_74.jpg'>"
 collection: portfolio
 ---
