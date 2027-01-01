@@ -1,8 +1,6 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
-
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
-
+# 我是谁
+**从18岁开始，寻找人生的意义**
+目前寻找一份工作，中介别来，马 扁gun，吃苦耐劳，学习能力强，适应力满分，接受试用，希望报酬合适
 # Getting Started
 
 1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
