@@ -1,6 +1,6 @@
 ---
-title: "作品1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "作品3"
+excerpt: "freedom is not free<br/><img src='/images/微信图片_20261119211504_263_74.jpg'>"
 collection: portfolio
 ---
-become the owner of life
+freedom is not free
