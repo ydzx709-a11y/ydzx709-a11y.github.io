@@ -1,6 +1,7 @@
 ---
-title: "作品1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "作品2"
+excerpt: "just to do it<br/><img src='/images/2027CET6.png'>"
 collection: portfolio
 ---
-become the owner of life
+just to do it
+
