@@ -9,7 +9,7 @@
 
 main:
   - title: "作品"
-    url: https://ydzx709-a11y.github.io/portfolio/
+    url: /portfolio/
         
   - title: "文章"
     url: /year-archive/
